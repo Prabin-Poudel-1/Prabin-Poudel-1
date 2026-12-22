@@ -28,7 +28,7 @@ I am a Computer Engineering student in Nepal interested in **offline-first appli
 | :--- | :--- | :--- |
 | **[Sentinel AI](https://github.com/Prabin-Poudel-1/sentinel-si)** | Experimental policy enforcement for AI-agent actions, with approvals and audit trails. | Rust · Cedar · Python |
 | **[GhostCursor](https://github.com/Prabin-Poudel-1/ghost-curser)** | Privacy-focused browser extension for shared live cursors, click ripples, temporary laser drawings, and synchronized sticky notes over peer-to-peer connections. | TypeScript · WebRTC · Manifest V3 |
-| **[Rakshak](https://github.com/Prabin-Poudel-1/rakshak)** | Privacy-aware emergency assistance and store-and-forward rescue coordination. | Flutter · Android · Java |
+| **[Project Himalaya](https://github.com/Prabin-Poudel-1/Boring-game)** | Browser-based Himalayan driving and exploration sandbox with vehicle physics, mountain terrain, and multiple camera modes. | TypeScript · Three.js · WebGPU / WebGL |
 | **[Chitwan Care](https://github.com/Prabin-Poudel-1/waste-detection)** | **Hackathon-winning project** at an event organized by Bharatpur Metropolitan City. On-device waste detection, geolocated reports, and cleanup coordination. | Flutter · LiteRT · Spring Boot |
 | **[Interactive portfolio](https://github.com/Prabin-Poudel-1/Portfolio-website)** | Responsive project gallery, visual experiments, sound, and engineering case studies. | React · TypeScript · GSAP |
 
