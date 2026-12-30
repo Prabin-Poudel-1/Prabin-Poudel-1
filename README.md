@@ -4,18 +4,18 @@
 
 **Computer Engineering Student · Software Developer**
 
-*I build resilient systems for unreliable networks, safer AI agents, and real-world problems.*
+*I build secure software, reliable backend systems, and practical AI applications.*
 
 <a href="https://www.poudelprabin.com.np/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://github.com/Prabin-Poudel-1?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Projects-Source%20code-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3400&pause=1300&color=7785F5&center=true&vCenter=true&width=630&height=48&lines=Offline-first+systems;Security+for+AI+agents;Satellite+intelligence;Engineering+for+real-world+constraints" alt="Animated engineering interests" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3400&pause=1300&color=7785F5&center=true&vCenter=true&width=630&height=48&lines=Full-stack+development;Security+for+AI+agents;Applied+machine+learning;Engineering+for+real-world+constraints" alt="Animated engineering interests" />
 
 </div>
 
 ## About me
 
-I am a Computer Engineering student in Nepal interested in **offline-first applications, backend systems, AI security, and satellite intelligence**. I focus on building working prototypes, testing their assumptions, and documenting their limitations.
+I am a Computer Engineering student in Nepal interested in **full-stack development, backend systems, AI security, and applied machine learning**. I focus on building working prototypes, testing their assumptions, and documenting their limitations.
 
 - **Currently exploring:** secure AI-agent authorization, emergency coordination, and resilient mobile applications.
 - **Working with:** Flutter/Dart, Java/Spring Boot, React/TypeScript, Python, Rust, and PostgreSQL.
@@ -28,7 +28,7 @@ I am a Computer Engineering student in Nepal interested in **offline-first appli
 | :--- | :--- | :--- |
 | **[Sentinel AI](https://github.com/Prabin-Poudel-1/sentinel-si)** | Experimental policy enforcement for AI-agent actions, with approvals and audit trails. | Rust · Cedar · Python |
 | **[GhostCursor](https://github.com/Prabin-Poudel-1/ghost-curser)** | Privacy-focused browser extension for shared live cursors, click ripples, temporary laser drawings, and synchronized sticky notes over peer-to-peer connections. | TypeScript · WebRTC · Manifest V3 |
-| **[Project Himalaya](https://github.com/Prabin-Poudel-1/Boring-game)** | Browser-based Himalayan driving and exploration sandbox with vehicle physics, mountain terrain, and multiple camera modes. | TypeScript · Three.js · WebGPU / WebGL |
+| **[Project Himalaya](https://github.com/Prabin-Poudel-1/Boring-game)** · [Play Game](https://game.poudelprabin.com.np/) | Browser-based Himalayan driving and exploration sandbox with vehicle physics, mountain terrain, and multiple camera modes. | TypeScript · Three.js · WebGPU / WebGL |
 | **[Chitwan Care](https://github.com/Prabin-Poudel-1/waste-detection)** | **Hackathon-winning project** at an event organized by Bharatpur Metropolitan City. On-device waste detection, geolocated reports, and cleanup coordination. | Flutter · LiteRT · Spring Boot |
 | **[Interactive portfolio](https://github.com/Prabin-Poudel-1/Portfolio-website)** | Responsive project gallery, visual experiments, sound, and engineering case studies. | React · TypeScript · GSAP |
 
@@ -59,12 +59,12 @@ Won a hackathon organized by Bharatpur Metropolitan City with **[Chitwan Care](h
 
 ### Security & systems
 
-![Cedar policies](https://img.shields.io/badge/Cedar_policies-475569?style=for-the-badge&logo=amazonaws&logoColor=white) ![Wasmtime](https://img.shields.io/badge/Wasmtime-654FF0?style=for-the-badge&logo=webassembly&logoColor=white) ![Offline-first design](https://img.shields.io/badge/Offline--first_design-0F766E?style=for-the-badge&logo=android&logoColor=white) ![Encrypted data handling](https://img.shields.io/badge/Encrypted_data_handling-115E59?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![Cedar policies](https://img.shields.io/badge/Cedar_policies-475569?style=for-the-badge&logo=amazonaws&logoColor=white) ![Wasmtime](https://img.shields.io/badge/Wasmtime-654FF0?style=for-the-badge&logo=webassembly&logoColor=white) ![Distributed systems](https://img.shields.io/badge/Distributed_systems-0F766E?style=for-the-badge&logo=android&logoColor=white) ![Encrypted data handling](https://img.shields.io/badge/Encrypted_data_handling-115E59?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
 ### Development tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-F3C316?style=for-the-badge&logo=linux&logoColor=000000)
-**Exploring further:** machine learning, cybersecurity, cloud infrastructure, and satellite-data analysis.
+**Exploring further:** machine learning, cybersecurity, cloud infrastructure, and software architecture.
 
 ## Contribution activity
 
